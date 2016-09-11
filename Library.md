@@ -21,7 +21,9 @@ Therefore certain features can only be used while in the presence of the robot a
 **2. Getting Started:**
 
 - Import the module
+    
     from RobotModule import *
+    
 - Initialization
 - Set start pos
 - Set start rot

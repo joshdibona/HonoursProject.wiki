@@ -5,6 +5,6 @@ The Raspied Educational Robotic Platform allows users to code on or submit code 
 
 Parts of the documentation: [Links to]
 * [[FAQ|Frequently Asked Questions]]
-* [Tutorials](https://github.com/Ruenzic/HonoursProject/wiki/Tutorials)
-* [Library](https://github.com/Ruenzic/HonoursProject/wiki/Library)
+* [Tutorials|Tutorials]]
+* [Library|Library]]
 

@@ -1,2 +1,9 @@
-Welcome to the Raspied wiki!
+Raspied v1.0 Documentation
+
+Welcome! This is the documentation for Raspied v 1.0, last updated Sep 11, 2016.
+
+Parts of the documentation: [Links to]
+* FAQ
+* Tutorial
+* Library
 

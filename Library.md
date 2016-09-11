@@ -20,16 +20,48 @@ Therefore certain features can only be used while in the presence of the robot a
 
 **2. Getting Started:**
 
+- Initialization
+- Set start pos
+- Set start rot
+
 **3. Using the Grid World:**
+
+- Get pos
+- Get rot
+- print grid
 
 **4. Obstacles on the Grid:**
 
+- add obstacles
+- reset obstacles
+
 **5. Controlling the Motors:**
+
+- forward
+- reverse
+- left
+- right
 
 **6. Free Roam:**
 
+- cont forward
+- cont reverse
+- cont left
+- cont right
+
 **7. Pathfinding:**
+
+- pathfind
+- follow path
 
 **8. Resetting the Robot:**
 
+- reset (obstacle and normal)
+- gpio cleanup
+
 **9. Controlling the LEDs:**
+
+- set_led_1
+- set led_2
+
+i might have changed these method names to the colours leds rather to make life easier

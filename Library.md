@@ -25,6 +25,9 @@ Therefore certain features can only be used while in the presence of the robot a
     `from RobotModule import *`
 
 - Initialization
+
+    `r = Robot()`
+
 - Set start pos
 - Set start rot
 

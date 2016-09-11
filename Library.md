@@ -1,4 +1,4 @@
-Library of Functions made available by the Robot Module
+**Library of Functions made available by the Robot Module**
 
 The module uses python as its language, so it is expected that you in-turn use python while using this module :)
 

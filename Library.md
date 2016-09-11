@@ -5,8 +5,10 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 1. Introduction
 * 2. Getting Started
 * 3. Using the Grid World
-* 4. [[my internal link|internal-ref]]
+* 4. Obstacles on the Grid
+* 5. Controlling the Motors
+* 6. Free roam
+* 7. Pathfinding
+* 8. Resetting the Robot
+* 9. Controlling the LEDs
 
-
-
-test

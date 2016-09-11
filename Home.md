@@ -5,6 +5,6 @@ The Raspied Educational Robotic Platform allows users to code on or submit code 
 
 Parts of the documentation: [Links to]
 * [[FAQ|Frequently Asked Questions]]
-* [Tutorials|Tutorials]]
-* [Library|Library]]
+* [[Tutorials|Tutorials]]
+* [[Library|Library]]
 

@@ -51,7 +51,7 @@ Therefore certain features can only be used while in the presence of the robot a
 
 - Import the module
 
-    `from RobotModule import *`
+    `>>>from RobotModule import *`
 
 - Initialization
 

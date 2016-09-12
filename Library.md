@@ -14,6 +14,12 @@ The module uses python as its language, so it is expected that you in-turn use p
 
 add a big table with operation - result containing all methods here
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
 **1. Introduction:**
 
 The robot will use a grid world as a means of movement. Each movement will be in the form of 1 unit or step.

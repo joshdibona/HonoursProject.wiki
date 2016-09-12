@@ -12,7 +12,6 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 8. Resetting the Robot
 * 9. Controlling the LEDs
 
-add a big table with operation - result containing all methods here
 
 | Operation        | Result           | Cool  |
 | ------------- |:-------------:| -----:|

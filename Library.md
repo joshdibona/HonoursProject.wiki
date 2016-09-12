@@ -25,10 +25,10 @@ The module uses python as its language, so it is expected that you in-turn use p
 | set_led_red(x) | Turn red led on/off      |    state |
 | cleanup() | Cleanup the GPIO Pins      |    None |
 | reset() | Reset the robot to it's start position      |    None |
-| contForward() | Move robot forward indefinitely      |    None |
-| contReverse() | Move robot backwards indefinitely      |    None |
-| contLeft() | Turn robot anti-clockwise indefinitely      |    None |
-| contRight() | Turn robot clockwise indefinitely      |    None |
+| cont_forward() | Move robot forward indefinitely      |    None |
+| cont_reverse() | Move robot backwards indefinitely      |    None |
+| cont_left() | Turn robot anti-clockwise indefinitely      |    None |
+| cont_right() | Turn robot clockwise indefinitely      |    None |
 | follow_path(x) | Have the robot follow a given path      |    path |
 | change_rot(a, b) | Change the rotation of the robot from a to b      |    current rotation, goal rotation |
 | get_pos() | Returns the position of the robot      |    None |
@@ -59,6 +59,7 @@ Therefore certain features can only be used while in the presence of the robot a
     `>>> r = Robot()`
 
 - Set start pos
+    `>>> r.set_start_pos(0,0) #Default is set to (0,0)`
 - Set start rot
 
 **3. Using the Grid World:**

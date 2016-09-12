@@ -14,7 +14,7 @@ The module uses python as its language, so it is expected that you in-turn use p
 
 add a big table with operation - result containing all methods here
 
-| Tables        | Are           | Cool  |
+| Operation        | Result           | Cool  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |

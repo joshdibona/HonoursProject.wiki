@@ -13,33 +13,33 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 9. Controlling the LEDs
 
 
-| Operation        | Result           | Cool  |
+| Operation        | Result           | Argument  |
 | ------------- |:-------------:| -----:|
-| Robot()      | right-aligned | $1600 |
-| forward(steps)      | centered      |   $12 |
-| reverse(steps) | are neat      |    $1 |
-| left(steps) | are neat      |    $1 |
-| right(steps) | are neat      |    $1 |
-| stop() | are neat      |    $1 |
-| set_led_green(state) | are neat      |    $1 |
-| set_led_red(state) | are neat      |    $1 |
-| cleanup() | are neat      |    $1 |
-| reset() | are neat      |    $1 |
-| contForward() | are neat      |    $1 |
-| contReverse() | are neat      |    $1 |
-| contLeft() | are neat      |    $1 |
-| contRight() | are neat      |    $1 |
-| follow_path(path) | are neat      |    $1 |
-| change_rot(current_rot, goal_rot) | are neat      |    $1 |
-| get_pos() | are neat      |    $1 |
-| get_rot() | are neat      |    $1 |
-| add_obstacles(obstacles) | are neat      |    $1 |
-| reset_obstacles() | are neat      |    $1 |
-| pathfind(start_pos, goal_pos) | are neat      |    $1 |
-| set_start_pos(x, y, rotation) | are neat      |    $1 |
-| get_start_pos() | are neat      |    $1 |
-| get_start_rot() | are neat      |    $1 |
-| print_grid() | are neat      |    $1 |
+| Robot()      | Create an object of Robot class | $1600 |
+| forward(x)      | Move robot x steps forward      |   steps |
+| reverse(x) | Move robot x steps backwards     |    steps |
+| left(x) | Turn the robot x steps anti-clockwise      |    steps |
+| right(x) | Turn the robot x steps clockwise      |    steps |
+| stop() | Stop the robot where it is      |    $1 |
+| set_led_green(x) | Turn green led on/off      |    state |
+| set_led_red(x) | Turn red led on/off      |    state |
+| cleanup() | Cleanup the GPIO Pins      |    $1 |
+| reset() | Reset the robot to it's start position      |    $1 |
+| contForward() | Move robot forward indefinitely      |    $1 |
+| contReverse() | Move robot backwards indefinitely      |    $1 |
+| contLeft() | Turn robot anti-clockwise indefinitely      |    $1 |
+| contRight() | Turn robot clockwise indefinitely      |    $1 |
+| follow_path(x) | Have the robot follow a given path      |    path |
+| change_rot(a, b) | are neat      |    current_rot, goal_rot |
+| get_pos() | Returns the position of the robot      |    $1 |
+| get_rot() | Returns the rotation of the robot      |    $1 |
+| add_obstacles(x) | are neat      |    obstacles |
+| reset_obstacles() | Reset the obstacles on the grid      |    $1 |
+| pathfind(a, b) | are neat      |    start_pos, goal_pos |
+| set_start_pos(x, y, r) | are neat      |    x, y, rotation |
+| get_start_pos() | Returns start position of robot      |    $1 |
+| get_start_rot() | Returns start rotation of robot      |    $1 |
+| print_grid() | Prints out a 2D map of the grid showing obstacles      |    $1 |
 
 **1. Introduction:**
 
@@ -51,11 +51,11 @@ Therefore certain features can only be used while in the presence of the robot a
 
 - Import the module
 
-    `>>>from RobotModule import *`
+    `>>> from RobotModule import *`
 
 - Initialization
 
-    `r = Robot()`
+    `>>> r = Robot()`
 
 - Set start pos
 - Set start rot

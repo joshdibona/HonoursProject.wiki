@@ -48,6 +48,12 @@ The robot will use a grid world as a means of movement. Each movement will be in
 The grid size is currently set to 10 x 10. any movement that will move the robot out its bounds won't be allowed. 
 Therefore certain features can only be used while in the presence of the robot as it moves the robot out the grid and needs to be physically reset back to the start position. The robot also needs to be reset at the end of every script, see the section on Resetting the Robot below for more information.
 
+The grid world is a 10 x 10 matrix with position (0,0) at the bottom right.
+
+When moving the robot forward and backwards, the robot will move 1 grid position/ or step in that direction at a time.
+When turning the robot, each step will move the robot 45 degrees either clockwise or anti-clockwise. 
+The values between 0 and 7 represent the rotation of the robot. 
+
 **2. Getting Started:**
 
 - Import the module

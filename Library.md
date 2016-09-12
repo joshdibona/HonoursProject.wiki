@@ -16,9 +16,16 @@ add a big table with operation - result containing all methods here
 
 | Operation        | Result           | Cool  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Robot()      | right-aligned | $1600 |
+| Forward(steps)      | centered      |   $12 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
+| Reverse(steps) | are neat      |    $1 |
 
 **1. Introduction:**
 

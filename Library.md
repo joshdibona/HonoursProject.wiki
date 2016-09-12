@@ -54,31 +54,40 @@ Therefore certain features can only be used while in the presence of the robot a
 
     `>>> from RobotModule import *`
 
-- Initialization
+- Initialization of class object
 
     `>>> r = Robot()`
 
-- Set start pos
+- Set start position of robot
+
     `>>> r.set_start_pos(0,0) #Default is set to (0,0)`
-- Set start rot
+
+- Set start rotation of robot
+
+    `>>> r.set_start_rot(0) #Default is set to 0`
 
 **3. Using the Grid World:**
 
-- Get pos
-- Get rot
-- print grid
+- Get the current position of the robot
+
+- Get the current rotation of the robot
+
+- Print out the grid map
 
 **4. Obstacles on the Grid:**
 
-- add obstacles
-- reset obstacles
+- Adding obstacles to the map
+- Resetting the map
 
 **5. Controlling the Motors:**
 
-- forward
-- reverse
-- left
-- right
+- Move the robot forward
+
+- Move the robot backwards
+
+- Rotate the robot to the left
+
+- Rotate the robot to the right
 
 **6. Free Roam:**
 
@@ -89,19 +98,23 @@ Therefore certain features can only be used while in the presence of the robot a
 
 **7. Pathfinding:**
 
-- pathfind
-- follow path
+- Use A* pathfinding to find a path from 1 spot to another, avoiding obstacles
+
+- Follow the path returned by the pathfinding method
 
 **8. Resetting the Robot:**
 
-- reset (obstacle and normal)
-- gpio cleanup
+- Reset the robot to its starting position & rotation
+
+- Cleanup the GPIO pins
 
 **9. Controlling the LEDs:**
 
-- set_led_1
-- set led_2
+- Turn on the green LED
 
-i might have changed these method names to the colours leds rather to make life easier
-also change names to follow lower case xxx_xxx_xxx() format. 
-change set_start to not include rotation, make that a seperate method
+- Turn off the green LED
+
+- Turn on the red LED
+
+- Turn off the red LED
+

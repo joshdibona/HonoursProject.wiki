@@ -13,22 +13,22 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 9. Controlling the LEDs
 
 
-| Operation        | Result           | Argument  |
+| Operation        | Result           | Arguments  |
 | ------------- |:-------------:| -----:|
-| Robot()      | Create an object of Robot class | $1600 |
-| forward(x)      | Move robot x steps forward      |   steps |
-| reverse(x) | Move robot x steps backwards     |    steps |
-| left(x) | Turn the robot x steps anti-clockwise      |    steps |
-| right(x) | Turn the robot x steps clockwise      |    steps |
-| stop() | Stop the robot where it is      |    $1 |
+| Robot()      | Create an object of Robot class | None |
+| forward(x)      | Move robot x steps forward      |   Number of steps |
+| reverse(x) | Move robot x steps backwards     |    Number of steps |
+| left(x) | Turn the robot x steps anti-clockwise      |    Number of steps |
+| right(x) | Turn the robot x steps clockwise      |    Number of steps |
+| stop() | Stop the robot where it is      |    None |
 | set_led_green(x) | Turn green led on/off      |    state |
 | set_led_red(x) | Turn red led on/off      |    state |
 | cleanup() | Cleanup the GPIO Pins      |    $1 |
-| reset() | Reset the robot to it's start position      |    $1 |
-| contForward() | Move robot forward indefinitely      |    $1 |
-| contReverse() | Move robot backwards indefinitely      |    $1 |
-| contLeft() | Turn robot anti-clockwise indefinitely      |    $1 |
-| contRight() | Turn robot clockwise indefinitely      |    $1 |
+| reset() | Reset the robot to it's start position      |    None |
+| contForward() | Move robot forward indefinitely      |    None |
+| contReverse() | Move robot backwards indefinitely      |    None |
+| contLeft() | Turn robot anti-clockwise indefinitely      |    None |
+| contRight() | Turn robot clockwise indefinitely      |    None |
 | follow_path(x) | Have the robot follow a given path      |    path |
 | change_rot(a, b) | Change the rotation of the robot from a to b      |    current_rot, goal_rot |
 | get_pos() | Returns the position of the robot      |    $1 |

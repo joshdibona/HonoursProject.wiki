@@ -30,13 +30,13 @@ The module uses python as its language, so it is expected that you in-turn use p
 | contLeft() | Turn robot anti-clockwise indefinitely      |    $1 |
 | contRight() | Turn robot clockwise indefinitely      |    $1 |
 | follow_path(x) | Have the robot follow a given path      |    path |
-| change_rot(a, b) | are neat      |    current_rot, goal_rot |
+| change_rot(a, b) | Change the rotation of the robot from a to b      |    current_rot, goal_rot |
 | get_pos() | Returns the position of the robot      |    $1 |
 | get_rot() | Returns the rotation of the robot      |    $1 |
-| add_obstacles(x) | are neat      |    obstacles |
+| add_obstacles(x) | Add obstacles to the grid      |    obstacles |
 | reset_obstacles() | Reset the obstacles on the grid      |    $1 |
-| pathfind(a, b) | are neat      |    start_pos, goal_pos |
-| set_start_pos(x, y, r) | are neat      |    x, y, rotation |
+| pathfind(a, b) | Returns a path from a to b avoiding obstacles      |    start_pos, goal_pos |
+| set_start_pos(x, y, r) | Set the start position of robot      |    x, y, rotation |
 | get_start_pos() | Returns start position of robot      |    $1 |
 | get_start_rot() | Returns start rotation of robot      |    $1 |
 | print_grid() | Prints out a 2D map of the grid showing obstacles      |    $1 |

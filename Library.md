@@ -23,23 +23,24 @@ The module uses python as its language, so it is expected that you in-turn use p
 | stop() | Stop the robot where it is      |    None |
 | set_led_green(x) | Turn green led on/off      |    state |
 | set_led_red(x) | Turn red led on/off      |    state |
-| cleanup() | Cleanup the GPIO Pins      |    $1 |
+| cleanup() | Cleanup the GPIO Pins      |    None |
 | reset() | Reset the robot to it's start position      |    None |
 | contForward() | Move robot forward indefinitely      |    None |
 | contReverse() | Move robot backwards indefinitely      |    None |
 | contLeft() | Turn robot anti-clockwise indefinitely      |    None |
 | contRight() | Turn robot clockwise indefinitely      |    None |
 | follow_path(x) | Have the robot follow a given path      |    path |
-| change_rot(a, b) | Change the rotation of the robot from a to b      |    current_rot, goal_rot |
-| get_pos() | Returns the position of the robot      |    $1 |
-| get_rot() | Returns the rotation of the robot      |    $1 |
-| add_obstacles(x) | Add obstacles to the grid      |    obstacles |
-| reset_obstacles() | Reset the obstacles on the grid      |    $1 |
-| pathfind(a, b) | Returns a path from a to b avoiding obstacles      |    start_pos, goal_pos |
-| set_start_pos(x, y, r) | Set the start position of robot      |    x, y, rotation |
-| get_start_pos() | Returns start position of robot      |    $1 |
-| get_start_rot() | Returns start rotation of robot      |    $1 |
-| print_grid() | Prints out a 2D map of the grid showing obstacles      |    $1 |
+| change_rot(a, b) | Change the rotation of the robot from a to b      |    current rotation, goal rotation |
+| get_pos() | Returns the position of the robot      |    None |
+| get_rot() | Returns the rotation of the robot      |    None |
+| add_obstacles(x) | Add obstacles to the grid      |    co-ordinates of obstacles |
+| reset_obstacles() | Reset the obstacles on the grid      |    None |
+| pathfind(a, b) | Returns a path from a to b avoiding obstacles      |    start, end |
+| set_start_pos(x, y) | Set the start position of robot      |    x, y |
+| set_start_pos(x) | Set the start rotation of robot      |    rotation |
+| get_start_pos() | Returns start position of robot      |    None |
+| get_start_rot() | Returns start rotation of robot      |    None |
+| print_grid() | Prints out a 2D map of the grid showing obstacles      |    None |
 
 **1. Introduction:**
 

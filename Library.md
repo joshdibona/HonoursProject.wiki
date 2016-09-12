@@ -101,3 +101,5 @@ Therefore certain features can only be used while in the presence of the robot a
 - set led_2
 
 i might have changed these method names to the colours leds rather to make life easier
+also change names to follow lower case xxx_xxx_xxx() format. 
+change set_start to not include rotation, make that a seperate method

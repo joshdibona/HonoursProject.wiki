@@ -17,15 +17,30 @@ add a big table with operation - result containing all methods here
 | Operation        | Result           | Cool  |
 | ------------- |:-------------:| -----:|
 | Robot()      | right-aligned | $1600 |
-| Forward(steps)      | centered      |   $12 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
-| Reverse(steps) | are neat      |    $1 |
+| forward(steps)      | centered      |   $12 |
+| reverse(steps) | are neat      |    $1 |
+| left(steps) | are neat      |    $1 |
+| right(steps) | are neat      |    $1 |
+| stop() | are neat      |    $1 |
+| set_led_green(state) | are neat      |    $1 |
+| set_led_red(state) | are neat      |    $1 |
+| cleanup() | are neat      |    $1 |
+| reset() | are neat      |    $1 |
+| contForward() | are neat      |    $1 |
+| contReverse() | are neat      |    $1 |
+| contLeft() | are neat      |    $1 |
+| contRight() | are neat      |    $1 |
+| follow_path(path) | are neat      |    $1 |
+| change_rot(current_rot, goal_rot) | are neat      |    $1 |
+| get_pos() | are neat      |    $1 |
+| get_rot() | are neat      |    $1 |
+| add_obstacles(obstacles) | are neat      |    $1 |
+| reset_obstacles() | are neat      |    $1 |
+| pathfind(start_pos, goal_pos) | are neat      |    $1 |
+| set_start_pos(x, y, rotation) | are neat      |    $1 |
+| get_start_pos() | are neat      |    $1 |
+| get_start_rot() | are neat      |    $1 |
+| print_grid() | are neat      |    $1 |
 
 **1. Introduction:**
 

@@ -50,15 +50,16 @@ Therefore certain features can only be used while in the presence of the robot a
 
 The grid world is a 10 x 10 matrix with position (0,0) at the bottom right.
 
-![](https://github.com/Ruenzic/HonoursProject/blob/master/10%20x%2010%20grid.jpg)
-![](https://github.com/Ruenzic/HonoursProject/blob/master/directions.png)
-
 When moving the robot forward and backwards, the robot will move 1 grid position/ or step in that direction at a time.
 
 When turning the robot, each step will move the robot 45 degrees either clockwise or anti-clockwise. 
 
-The values between 0 and 7 represent the rotation of the robot. 
+The values between 0 and 7 represent the rotation of the robot.
 
+![](https://github.com/Ruenzic/HonoursProject/blob/master/10%20x%2010%20grid.jpg)
+![](https://github.com/Ruenzic/HonoursProject/blob/master/directions.png)
+
+ 
 **2. Getting Started:**
 
 - Import the module

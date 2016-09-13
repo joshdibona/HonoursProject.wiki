@@ -82,24 +82,43 @@ The values between 0 and 7 represent the rotation of the robot.
 
 - Get the current position of the robot
 
+    `>>> r.get_pos()`
+
 - Get the current rotation of the robot
 
+   `>>> r.get_rot()`
+
 - Print out the grid map
+
+   `>>> r.print_grid()`
 
 **4. Obstacles on the Grid:**
 
 - Adding obstacles to the map
+
+    `r.add_obstacles([[2,2],[3,2],[4,2]]) # A 2D array containing [x,y] co-ordinates`
+
 - Resetting the map
+
+    `r.reset_obstacles() # Will clear the map of all obstacles`
 
 **5. Controlling the Motors:**
 
 - Move the robot forward
 
+    `r.forward(1) # With no arguments the robot will move 1 step`
+
 - Move the robot backwards
+
+    `r.reverse(1) # With no arguments the robot will move 1 step`
 
 - Rotate the robot to the left
 
+    `r.left(1) # With no arguments the robot will turn 1 step`
+
 - Rotate the robot to the right
+
+    `r.right(1) # With no arguments the robot will turn 1 step`
 
 **6. Free Roam:**
 

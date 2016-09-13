@@ -82,6 +82,16 @@ The values between 0 and 7 represent the rotation of the robot.
 
 **3. Using the Grid World:**
 
+Note: Almost all the methods that return a position will return a list of size 2. Containing the x and y co-ordinates in that order. An example of how to access elements in a list is below:
+
+    `>>> a = [2,3]
+     >>> len(a)
+     2
+     >>> a[0] # Returns x value (first element)
+     2
+     >>> a[1] # Returns y value (last element)
+     3`
+
 - Get the current position of the robot
 
     `>>> r.get_pos()`

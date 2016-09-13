@@ -94,21 +94,33 @@ Note: Almost all the methods that return a position will return a list of size 2
 
 - Get the current position of the robot
 
-    `>>> r.get_pos()`
+    `>>> r.get_pos()
+     [0,0]`
 
 - Get the current rotation of the robot
 
-   `>>> r.get_rot()`
+   `>>> r.get_rot()
+    0`
 
 - Print out the grid map
 
-   `>>> r.print_grid()`
+   `>>> r.print_grid() #Obstacles are shown with a '1' on the map. 
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000
+    0000000000`
 
 **4. Obstacles on the Grid:**
 
 - Adding obstacles to the map
 
-    `>>> r.add_obstacles([[2,2],[3,2],[4,2]]) # A 2D array containing [x,y] co-ordinates`
+    `>>> r.add_obstacles([[2,2],[3,2],[4,2]]) # A 2D array containing [x,y] co-ordinates` 
 
 - Resetting the map
 

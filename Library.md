@@ -9,8 +9,9 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 5. Controlling the Motors
 * 6. Free Roam
 * 7. Pathfinding
-* 8. Resetting the Robot
-* 9. Controlling the LEDs
+* 8. Working with the Nodes
+* 9. Resetting the Robot
+* 10. Controlling the LEDs
 
 
 | Operation        | Result           | Arguments  |
@@ -41,6 +42,7 @@ The module uses python as its language, so it is expected that you in-turn use p
 | get_start_pos() | Returns start position of robot      |    None |
 | get_start_rot() | Returns start rotation of robot      |    None |
 | print_grid() | Prints out a 2D map of the grid showing obstacles      |    None |
+| getPosition() | Returns the position of the node      |    None |
 
 **1. Introduction:**
 
@@ -148,7 +150,13 @@ The values between 0 and 7 represent the rotation of the robot.
 
     `>>> r.follow_path(path_nodes) # path_nodes variable from pathfinding method above`
 
-**8. Resetting the Robot:**
+**8. Working with the Nodes:**
+
+- get the position of the node
+
+    `>>> node.getPosition()`
+
+**9. Resetting the Robot:**
 
 - Reset the robot to its starting position & rotation
 
@@ -158,7 +166,7 @@ The values between 0 and 7 represent the rotation of the robot.
 
     `>>> r.cleanup()`
 
-**9. Controlling the LEDs:**
+**10. Controlling the LEDs:**
 
 - Turn on the green LED
 

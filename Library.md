@@ -96,56 +96,83 @@ The values between 0 and 7 represent the rotation of the robot.
 
 - Adding obstacles to the map
 
-    `r.add_obstacles([[2,2],[3,2],[4,2]]) # A 2D array containing [x,y] co-ordinates`
+    `>>> r.add_obstacles([[2,2],[3,2],[4,2]]) # A 2D array containing [x,y] co-ordinates`
 
 - Resetting the map
 
-    `r.reset_obstacles() # Will clear the map of all obstacles`
+    `>>> r.reset_obstacles() # Will clear the map of all obstacles`
 
 **5. Controlling the Motors:**
 
 - Move the robot forward
 
-    `r.forward(1) # With no arguments the robot will move 1 step`
+    `>>> r.forward(1) # With no arguments the robot will move 1 step`
 
 - Move the robot backwards
 
-    `r.reverse(1) # With no arguments the robot will move 1 step`
+    `>>> r.reverse(1) # With no arguments the robot will move 1 step`
 
 - Rotate the robot to the left
 
-    `r.left(1) # With no arguments the robot will turn 1 step`
+    `>>> r.left(1) # With no arguments the robot will turn 1 step`
 
 - Rotate the robot to the right
 
-    `r.right(1) # With no arguments the robot will turn 1 step`
+    `>>> r.right(1) # With no arguments the robot will turn 1 step`
 
 **6. Free Roam:**
 
 - cont forward
+
+    `>>> r.cont_forward()`
+
 - cont reverse
+
+    `>>> r.cont_reverse()`
+
 - cont left
+
+    `>>> r.cont_left()`
+
 - cont right
+
+    `>>> r.cont_right()`
 
 **7. Pathfinding:**
 
 - Use A* pathfinding to find a path from 1 spot to another, avoiding obstacles
 
+    `>>> path_nodes = r.pathfind([0,0],[8,8]) # Returns an array of nodes to be used as an argument for follow_path method`
+
 - Follow the path returned by the pathfinding method
+
+    `>>> r.follow_path(path_nodes) # path_nodes variable from pathfinding method above`
 
 **8. Resetting the Robot:**
 
 - Reset the robot to its starting position & rotation
 
+    `>>> r.reset()`
+
 - Cleanup the GPIO pins
+
+    `>>> r.cleanup()`
 
 **9. Controlling the LEDs:**
 
 - Turn on the green LED
 
+    `>>> r.set_led_green(1)`
+
 - Turn off the green LED
+
+    `>>> r.set_led_green(0)`
 
 - Turn on the red LED
 
+    `>>> r.set_led_red(1)`
+
 - Turn off the red LED
+
+    `>>> r.set_led_red(0)`
 

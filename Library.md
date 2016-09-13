@@ -106,14 +106,23 @@ Note: Almost all the methods that return a position will return a list of size 2
 
    `>>> r.print_grid() #Obstacles are shown with a '1' on the map. 
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000
+
     0000000000`
 
 **4. Obstacles on the Grid:**

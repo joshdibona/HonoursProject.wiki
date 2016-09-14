@@ -95,7 +95,6 @@ Note: Almost all the methods that return a position will return a list of size 2
 - Get the current position of the robot
 
     `>>> r.get_pos()
-
      [0,0]`
 
 - Get the current rotation of the robot

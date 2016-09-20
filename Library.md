@@ -44,7 +44,7 @@ The module uses python as its language, so it is expected that you in-turn use p
 | print_grid() | Prints out a 2D map of the grid showing obstacles      |    None |
 | getPosition() | Returns the position of the node      |    None |
 
-****1. Introduction:****
+**1. Introduction:**
 
 The robot will use a grid world as a means of movement. Each movement will be in the form of 1 unit or step.
 The grid size is currently set to 10 x 10. any movement that will move the robot out its bounds won't be allowed. 

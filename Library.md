@@ -244,7 +244,7 @@ Note: Almost all the methods that return a position will return a list of size 2
 
     `>>> photoName = "picture1"`
 
-    `>>> r.camera.take_photo(photoName)
+    `>>> r.camera.take_photo(photoName)`
 
 - Detecting the colour of a photograph
 

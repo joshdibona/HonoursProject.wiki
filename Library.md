@@ -11,7 +11,10 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 7. Pathfinding
 * 8. Working with the Nodes
 * 9. Resetting the Robot
-* 10. Controlling the LEDs
+* 10. Using the LEDs
+* 11. Using the Infrared Sensor
+* 12. Using the Ultrasonic Sensor
+* 13. Using the Camera
 
 
 | Operation        | Result           | Arguments  |
@@ -193,21 +196,28 @@ Note: Almost all the methods that return a position will return a list of size 2
 
     `>>> r.cleanup()`
 
-**10. Controlling the LEDs:**
+**10. Using the LEDs:**
 
-- Turn on the green LED
+- Instantiate a robot object
 
-    `>>> r.set_led_green(1)`
+    `>>> from Robot import *`
+    `>>> r = Robot()`
 
-- Turn off the green LED
+- Turning on the LEDs
 
-    `>>> r.set_led_green(0)`
+    `>>> r.led.red_on()`
+    `>>> r.led.blue_on()`
+    `>>> r.led.yellow_on()`
 
-- Turn on the red LED
+- Turning off the LEDs
 
-    `>>> r.set_led_red(1)`
+    `>>> r.led.red_off()`
+    `>>> r.led.blue_off()`
+    `>>> r.led.yellow_off()`
 
-- Turn off the red LED
+- Flashing the LEDs
 
-    `>>> r.set_led_red(0)`
+    `>>> r.led.red_flash()`
+    `>>> r.led.blue_flash()`
+    `>>> r.led.yellow_flash()`
 

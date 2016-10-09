@@ -12,8 +12,8 @@ The module uses python as its language, so it is expected that you in-turn use p
 * 8. Working with the Nodes
 * 9. Resetting the Robot
 * 10. Using the LEDs
-* 11. Using the Infrared Sensor
-* 12. Using the Ultrasonic Sensor
+* 11. Using the Infrared (IR) Sensor
+* 12. Using the Ultrasonic (US) Sensor
 * 13. Using the Camera
 
 
@@ -207,18 +207,34 @@ Note: Almost all the methods that return a position will return a list of size 2
 - Turning on the LEDs
 
     `>>> r.led.red_on()`
+
     `>>> r.led.blue_on()`
+
     `>>> r.led.yellow_on()`
 
 - Turning off the LEDs
 
     `>>> r.led.red_off()`
+
     `>>> r.led.blue_off()`
+
     `>>> r.led.yellow_off()`
 
 - Flashing the LEDs
 
     `>>> r.led.red_flash()`
+
     `>>> r.led.blue_flash()`
+
     `>>> r.led.yellow_flash()`
+
+**10. Using the Infrared (IR) Sensor:**
+
+- Detecting an obstacle
+
+    `>>> detected = r.ir.detect_obstacle()`
+
+- Waiting for an obstacle
+
+    `>>> detected = r.ir.wait_for_obstacle()`
 

@@ -200,13 +200,13 @@ Note: Almost all the methods that return a position will return a list of size 2
 
 - Instantiate a robot object
 
-    `>>> from Robot import *`
+    `>>> from Robot import *\n`
     `>>> r = Robot()`
 
 - Turning on the LEDs
 
-    `>>> r.led.red_on()`
-    `>>> r.led.blue_on()`
+    `>>> r.led.red_on()\n`
+    `>>> r.led.blue_on()\n`
     `>>> r.led.yellow_on()`
 
 - Turning off the LEDs

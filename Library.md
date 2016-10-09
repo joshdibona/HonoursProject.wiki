@@ -198,12 +198,6 @@ Note: Almost all the methods that return a position will return a list of size 2
 
 **10. Using the LEDs:**
 
-- Instantiate a robot object
-
-    `>>> from Robot import *`
-
-    `>>> r = Robot() `
-
 - Turning on the LEDs
 
     `>>> r.led.red_on()`
@@ -228,7 +222,7 @@ Note: Almost all the methods that return a position will return a list of size 2
 
     `>>> r.led.yellow_flash()`
 
-**10. Using the Infrared (IR) Sensor:**
+**11. Using the Infrared (IR) Sensor:**
 
 - Detecting an obstacle
 
@@ -238,3 +232,20 @@ Note: Almost all the methods that return a position will return a list of size 2
 
     `>>> detected = r.ir.wait_for_obstacle()`
 
+**12. Using the Ultrasonic (US) Sensor:**
+
+- Calculating the distance to an object
+
+    `>>> distance = r.ultrasonic.get_distance()`
+
+**13. Using the Camera:**
+
+- Taking a photograph
+
+    `>>> photoName = "picture1"`
+
+    `>>> r.camera.take_photo(photoName)
+
+- Detecting the colour of a photograph
+
+    `>>> colour = r.camera.detect_colour(photoName)`

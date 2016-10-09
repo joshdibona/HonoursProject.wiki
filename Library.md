@@ -37,12 +37,15 @@ The module uses python as its language, so it is expected that you in-turn use p
 | add_obstacles(x) | Add obstacles to the grid      |    co-ordinates of obstacles |
 | reset_obstacles() | Reset the obstacles on the grid      |    None |
 | pathfind(a, b) | Returns a path from a to b avoiding obstacles      |    start, end |
-| set_start_pos(x, y) | Set the start position of robot      |    x, y |
+| set_start_pos(x, y) | Set the start position of robot      |    x coordinate, y coordinate |
 | set_start_pos(x) | Set the start rotation of robot      |    rotation |
 | get_start_pos() | Returns start position of robot      |    None |
 | get_start_rot() | Returns start rotation of robot      |    None |
 | print_grid() | Prints out a 2D map of the grid showing obstacles      |    None |
 | getPosition() | Returns the position of the node      |    None |
+| take_photo(x) | Takes a photograph      |    Filename x |
+| detect_colour(x) | Calculates an images colour, returns "red", "green", or "blue"      |    Filename x |
+
 
 **1. Introduction:**
 

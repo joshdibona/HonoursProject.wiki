@@ -25,8 +25,6 @@ The module uses python as its language, so it is expected that you in-turn use p
 | left(x) | Turn the robot x steps anti-clockwise      |    Number of steps |
 | right(x) | Turn the robot x steps clockwise      |    Number of steps |
 | stop() | Stop the robot where it is      |    None |
-| set_led_green(x) | Turn green led on/off      |    state |
-| set_led_red(x) | Turn red led on/off      |    state |
 | cleanup() | Cleanup the GPIO Pins      |    None |
 | reset() | Reset the robot to it's start position      |    None |
 | cont_forward() | Move robot forward indefinitely      |    None |

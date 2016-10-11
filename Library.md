@@ -82,7 +82,7 @@ The values between 0 and 7 represent the rotation of the robot.
 
 - Import the module
 
-    `>>> from RobotModule import *`
+    `>>> from Robot import *`
 
 - Initialization of class object
 

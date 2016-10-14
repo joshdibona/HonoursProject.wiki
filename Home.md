@@ -9,6 +9,14 @@ Parts of the documentation:
 * [[1. Introduction| 1. Introduction]]
 * [[2. Getting Started| 2. Getting Started]]
 * [[3. Using the Grid World| 3. Using the Grid World]]
+* [[4. Obstacles on the Grid| 4. Obstacles on the Grid]]
+* [[5. Moving the Robot| 5. Moving the Robot]]
+* [[6. Pathfinding| 6. Pathfinding]]
+* [[7. Working with the Nodes| 7. Working with the Nodes]]
+* [[8. Using the LEDs| 8. Using the LEDs]]
+* [[9. Using the Infrared (IR) Sensor| 9. Using the Infrared (IR) Sensor]]
+* [[10. Using the Ultrasonic (US) Sensor| 10. Using the Ultrasonic (US) Sensor]]
+* [[11. Using the Camera| 11. Using the Camera]]
 
 
 

@@ -44,20 +44,20 @@ The module uses python as its language, so it is expected that you in-turn use p
 | get_start_rot() | Returns start rotation of robot      |    None |
 | print_grid() | Prints out a 2D map of the grid showing obstacles      |    None |
 | getPosition() | Returns the position of the node      |    None |
-| take_photo(x) | Takes a photograph      |    Filename x |
-| detect_colour(x) | Calculates an images colour, returns "red", "green", or "blue"      |    Filename x |
-| detect_obstacle() | Returns True is an obstacle is detected, False if not      |    None |
-| wait_for_obstacle() | Waits for an obstacle and returns True when one is detected. If no obstacle is detected within 10 seconds, returns False      |    None |
-| red_on() | Turns on the red LED      |    None |
-| red_off() | Turns off the red LED      |    None |
-| red_flash() | Flashes the the red LED      |    None |
-| blue_on() | Turns on the blue LED      |    None |
-| blue_off() | Turns off the blue LED      |    None |
-| blue_flash() | Flashes the the blue LED      |    None |
-| yellow_on() | Turns on the yellow LED      |    None |
-| yellow_off() | Turns off the yellow LED      |    None |
-| yellow_flash() | Flashes the the yellow LED      |    None |
-| get_distance() | Calculates and returns the distance to the nearest object in centimeters      |    None |
+| camera.take_photo(x) | Takes a photograph      |    Filename x |
+| camera.detect_colour(x) | Calculates an images colour, returns "red", "green", or "blue"      |    Filename x |
+| ir.detect_obstacle() | Returns True is an obstacle is detected, False if not      |    None |
+| ir.wait_for_obstacle() | Waits for an obstacle and returns True when one is detected. If no obstacle is detected within 10 seconds, returns False      |    None |
+| led.red_on() | Turns on the red LED      |    None |
+| led.red_off() | Turns off the red LED      |    None |
+| led.red_flash() | Flashes the the red LED      |    None |
+| led.blue_on() | Turns on the blue LED      |    None |
+| led.blue_off() | Turns off the blue LED      |    None |
+| led.blue_flash() | Flashes the the blue LED      |    None |
+| led.yellow_on() | Turns on the yellow LED      |    None |
+| led.yellow_off() | Turns off the yellow LED      |    None |
+| led.yellow_flash() | Flashes the the yellow LED      |    None |
+| ultrasonic.get_distance() | Calculates and returns the distance to the nearest object in centimeters      |    None |
 
 
 **1. Introduction:**

@@ -11,7 +11,7 @@ Parts of the documentation:
 * [[03. Using the Grid World| 03. Using the Grid World]]
 * [[04. Obstacles on the Grid| 04. Obstacles on the Grid]]
 * [[05. Moving the Robot| 05. Moving the Robot]]
-* [[06. Pathfinding| 6. Pathfinding]]
+* [[06. Pathfinding| 06. Pathfinding]]
 * [[07. Working with the Nodes| 07. Working with the Nodes]]
 * [[08. Using the LEDs| 08. Using the LEDs]]
 * [[09. Using the Infrared (IR) Sensor| 09. Using the Infrared (IR) Sensor]]

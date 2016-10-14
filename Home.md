@@ -8,6 +8,7 @@ Parts of the documentation:
 * [[Library|Library]]
 * [[1. Introduction| 1. Introduction]]
 * [[2. Getting Started| 2. Getting Started]]
+* [[3. Using the Grid World| 3. Using the Grid World]]
 
 
 
